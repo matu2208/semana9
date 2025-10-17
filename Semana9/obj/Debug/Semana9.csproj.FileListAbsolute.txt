@@ -1,0 +1,2 @@
+C:\Users\UPN\Documents\Laboratorio\Semana9\Semana9\obj\Debug\Semana9.csproj.AssemblyReference.cache
+C:\Users\UPN\Documents\Laboratorio\Semana9\Semana9\obj\Debug\Semana9.csproj.CoreCompileInputs.cache
